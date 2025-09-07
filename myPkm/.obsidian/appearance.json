@@ -1,0 +1,8 @@
+{
+  "theme": "moonstone",
+  "accentColor": "#f25a07",
+  "interfaceFontFamily": "Arial",
+  "textFontFamily": "Arial",
+  "baseFontSize": 18,
+  "baseFontSizeAction": true
+}
